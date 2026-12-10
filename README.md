@@ -19,4 +19,4 @@ AI consultant based in Aarhus, Denmark. I build practical AI solutions that save
 - **Invoice Matching** – AI that matches invoices to orders *(in progress)*
 
 ## 📫 Contact
-LinkedIn: *(link coming)*
+LinkedIn: [linkedin.com/in/tugbakaradeniz](https://www.linkedin.com/in/tugbakaradeniz/)
