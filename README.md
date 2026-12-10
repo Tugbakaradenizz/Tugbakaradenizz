@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Tugba 👋
 
-<!--
-**Tugbakaradenizz/Tugbakaradenizz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI consultant based in Aarhus, Denmark. I build practical AI solutions that save time and reduce errors – with a human always in the loop.
 
-Here are some ideas to get you started:
+**Background:** MSc in IT (Digital Design), Aarhus University · UX design, digital projects and recruitment
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ What I work with
+- Claude, AI agents and Skills
+- Python, Streamlit and Pandas
+- Workflow automation
+- VS Code and GitHub
+
+## 📂 Projects
+- **Product Data Validation** – finds errors in product data and suggests fixes for approval *(coming soon)*
+- **Invoice Matching** – AI that matches invoices to orders *(in progress)*
+
+## 📫 Contact
+LinkedIn: *(link coming)*
