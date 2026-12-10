@@ -4,7 +4,7 @@ AI consultant based in Aarhus, Denmark. I build practical AI solutions that save
 
 **Background:** MSc in IT (Digital Design), Aarhus University
 
-- Implemented SharePoint in HR at Arla Foods
+- Implemented SharePoint in HR at Arla Foods – including user training
 - Customized HubSpot as recruitment consultant at Lead The Talent
 - UX design and digital projects at Arla Foods and FOF
   
