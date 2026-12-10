@@ -2,8 +2,12 @@
 
 AI consultant based in Aarhus, Denmark. I build practical AI solutions that save time and reduce errors – with a human always in the loop.
 
-**Background:** MSc in IT (Digital Design), Aarhus University · UX design, digital projects and recruitment
+**Background:** MSc in IT (Digital Design), Aarhus University
 
+- Implemented SharePoint in HR at Arla Foods
+- Customized HubSpot as recruitment consultant at Lead The Talent
+- UX design and digital projects at Arla Foods and FOF
+  
 ## 🛠️ What I work with
 - Claude, AI agents and Skills
 - Python, Streamlit and Pandas
